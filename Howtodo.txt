@@ -1,0 +1,144 @@
+# Project Implementation Steps
+
+## Step 1: Create the Project Folder
+
+Create a project folder named:
+
+`project_sankranthi_sentiment`
+
+Open the folder in Visual Studio Code.
+
+## Step 2: Create a Virtual Environment
+
+Run the following command in the terminal:
+
+```bash
+python -m venv venv
+```
+
+## Step 3: Activate the Virtual Environment
+
+For Windows PowerShell:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+## Step 4: Install Required Packages
+
+Install the required Python libraries:
+
+```bash
+pip install langchain-core langchain-google-genai python-dotenv
+```
+
+## Step 5: Create requirements.txt
+
+Save the installed dependencies:
+
+```bash
+pip freeze > requirements.txt
+```
+
+## Step 6: Configure the Gemini API
+
+Create an environment file named `poorna.env` and add the Gemini API key:
+
+```text
+GOOGLE_API_KEY=your_actual_api_key
+```
+
+Load the API key using the `python-dotenv` library.
+
+## Step 7: Import Required Libraries
+
+Import the required Python modules for:
+
+- Environment variable management
+- Gemini model integration
+- JSON processing
+- File handling
+
+## Step 8: Initialise the Gemini Model
+
+Configure the Google Gemini model using LangChain and the API key.
+
+## Step 9: Design the Analytical Prompt
+
+Create a prompt that instructs Gemini to:
+
+- Identify business regions across five South Indian states.
+- Identify relevant websites and information sources.
+- Analyse cultural sentiment.
+- Analyse business sentiment.
+- Analyse harvesting and agricultural sentiment.
+- Focus on the upcoming Sankranthi/Pongal 2027 festival.
+- Return the response in structured JSON format.
+
+## Step 10: Generate the Analysis
+
+Send the analytical prompt to Gemini using LangChain.
+
+Receive the generated response containing state-wise regional information and sentiment analysis.
+
+## Step 11: Extract the Model Response
+
+Extract the generated text from the Gemini response for further processing.
+
+## Step 12: Validate the JSON Response
+
+Use Python's built-in `json` module to validate and convert the generated response into structured data.
+
+## Step 13: Save the Output
+
+Save the validated response to a JSON file using Python's file-handling and JSON functions.
+
+Output file:
+
+`sankranthi_sentiment.json`
+
+## Step 14: Execute the Program
+
+Run the Python program using:
+
+```bash
+python code.py
+```
+
+The program loads the API key, initialises Gemini, sends the prompt, receives the response, validates the JSON, and saves the output file.
+
+## Step 15: Verify the Output
+
+Open `sankranthi_sentiment.json` and verify that:
+
+- All five states are included.
+- Business regions are identified.
+- Cultural, business, and harvesting sentiment are included.
+- Relevant information sources are listed.
+- The JSON structure is valid.
+
+## Step 16: Upload the Project to GitHub
+
+Add the project files:
+
+```bash
+git add .
+```
+
+Check the staged files:
+
+```bash
+git status
+```
+
+Commit the changes:
+
+```bash
+git commit -m "Complete Sankranthi 2027 sentiment analysis project"
+```
+
+Push the project to GitHub:
+
+```bash
+git push
+```
