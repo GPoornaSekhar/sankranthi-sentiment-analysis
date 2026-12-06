@@ -1,0 +1,6 @@
+venv/
+.venv/
+.env
+poorna.env
+__pycache__/
+*.pyc
