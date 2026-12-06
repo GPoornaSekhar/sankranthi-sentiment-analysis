@@ -1,8 +1,8 @@
-# Sankranthi/Pongal 2027 Sentiment Analysis
+# Sankranthi/Pongal 2027 Cultural, Business and Harvesting Sentiment Analysis
 
-## Project Overview
+## 1. Project Objective
 
-This project analyses the cultural, business and harvesting aspects of the upcoming Sankranthi/Pongal 2027 festival across five South Indian states:
+The objective of this project is to analyse the cultural, business, and harvesting sentiment associated with the Sankranthi/Pongal festival in January 2027 across five South Indian states:
 
 - Andhra Pradesh
 - Telangana
@@ -10,104 +10,71 @@ This project analyses the cultural, business and harvesting aspects of the upcom
 - Kerala
 - Karnataka
 
-The project uses Python, LangChain and Google's Gemini model to generate a structured research report in JSON format.
+The project aims to identify important business regions, explore relevant information sources, and generate a structured regional analysis using Generative AI.
 
-## Objectives
+## 2. Technologies Used
 
-- Identify important business regions across the selected states.
-- Identify websites that provide relevant agricultural, business and regional information.
-- Consolidate cultural, business and harvesting-related findings.
-- Organise the results into a structured JSON output.
+- **Python:** Programming language used to develop the project.
+- **Google Gemini API:** AI model used to generate regional sentiment analysis.
+- **LangChain:** Framework used to integrate the Gemini API with Python.
+- **JSON:** Used to store and structure the generated analysis.
+- **python-dotenv:** Used to manage API credentials securely.
 
-## Technologies Used
+## 3. Methodology
 
-- Python
-- LangChain
-- Google Gemini API
-- JSON
-- python-dotenv
+The project follows these steps:
 
-## Project Files
+1. Define the project objective and design an analytical prompt.
+2. Configure the Google Gemini API securely.
+3. Integrate Gemini with Python using LangChain.
+4. Identify relevant business regions across the five South Indian states.
+5. Identify websites and information sources relevant to regional business activities and festival sentiment.
+6. Generate cultural, business, and harvesting sentiment for the upcoming Sankranthi/Pongal 2027 festival.
+7. Consolidate the AI-generated response into a structured format.
+8. Validate the response using Python's JSON module.
+9. Store the structured output in a JSON file.
 
-| File                        | Description                             |
-| --------------------------- | --------------------------------------- |
-| `code.py`                   | Main Python program                     |
-| `sankranthi_sentiment.json` | Generated research output               |
-| `requirements.txt`          | Python dependencies                     |
-| `.gitignore`                | Excludes API keys and unnecessary files |
+## 4. Key Analysis Areas
 
-## Installation and Setup
+**Cultural Sentiment:** Studies traditional celebrations, customs, family gatherings, regional festival activities, and cultural significance.
 
-### 1. Clone the repository
+**Business Sentiment:** Examines the potential impact of the festival on retail, textiles, food businesses, tourism, transportation, and other relevant industries.
 
-```bash
-git clone https://github.com/GPoornaSekhar/sankranthi-sentiment-analysis.git
-```
+**Harvesting Sentiment:** Examines agricultural activities, seasonal harvesting, farmers' celebrations, crop-related activities, and expectations of prosperity.
 
-### 2. Open the project folder
+**Regional Business Analysis:** Identifies important business regions and their relevance to festival-related economic activities across the five states.
 
-```bash
-cd sankranthi-sentiment-analysis
-```
+**Information Sources:** Identifies relevant websites and information sources that can be used to verify regional business and agricultural information.
 
-### 3. Create a virtual environment
+## 5. Project Output
 
-```bash
-python -m venv venv
-```
+The primary output file is:
 
-### 4. Activate the virtual environment
+`sankranthi_sentiment.json`
 
-Windows PowerShell:
+It contains structured information, including:
 
-```powershell
-.\venv\Scripts\Activate.ps1
-```
+- State-wise business regions
+- Regional business activities
+- Cultural sentiment
+- Business sentiment
+- Harvesting sentiment
+- Relevant information sources
+- Festival-related observations and expectations
 
-### 5. Install dependencies
+The output is organised in JSON format to support structured data processing and further analysis.
 
-```bash
-pip install -r requirements.txt
-```
+## 6. Limitations
 
-### 6. Configure the Gemini API key
+- The analysis is AI-generated and may contain inaccurate or incomplete information.
+- Sentiment descriptions are qualitative and are not based on verified numerical market indicators.
+- Listed websites and information sources require individual verification.
+- Future business and agricultural trends may change before January 2027.
+- The analysis represents expectations and anticipated activities rather than confirmed future outcomes.
+- Findings should be validated using reliable government sources, agricultural reports, regional news publications, and other trustworthy information sources.
 
-Create a `.env` file in the project folder and add:
+## 7. Conclusion
 
-```text
-GOOGLE_API_KEY=your_gemini_api_key
-```
+This project demonstrates how Python, Generative AI, LangChain, and structured JSON data can be combined to study the potential cultural, business, and agricultural impact of the Sankranthi/Pongal 2027 festival.
 
-Replace `your_gemini_api_key` with your own API key.
-
-Do not upload the `.env` file to GitHub.
-
-## Run the Project
-
-Run the Python program:
-
-```bash
-python code.py
-```
-
-The program uses LangChain to send the research prompt to Gemini and generates a structured JSON response.
-
-The output is saved as:
-
-```text
-sankranthi_sentiment.json
-```
-
-## Output
-
-The JSON output contains information about the five selected states, including cultural traditions, business regions, relevant websites and sentiment-related findings.
-
-## Research Limitations
-
-The current version uses knowledge-based analysis and does not perform live website verification or real-time market data collection.
-
-Therefore, current business conditions, agricultural prices and sentiment should be independently verified using reliable sources.
-
-## Author
-
-GPoornasekhar
+It provides a foundation for analysing festival-related business activities, identifying important regional markets, and exploring agricultural sentiment across five South Indian states.
